@@ -11,7 +11,7 @@ burp-montoya = "2026.7"
 # Transitive Dependency Overrides (CVE fixes)
 netty = "4.2.22.Final"
 bouncycastle = "1.87"
-opentelemetry = "1.69.0"
+opentelemetry = "1.69.1"
 
 # Test Dependencies
 mockk = "1.14.11"
